@@ -1,0 +1,27 @@
+# Global
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+.env.*
+!*.env.example
+
+# Node
+/node_modules
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build
+dist/
+coverage/
+
+# Docker
+*.pid
+docker-data/
+*.tar
+
+# Editor/OS
+.vscode/
+.idea/
